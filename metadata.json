@@ -1,0 +1,5 @@
+{
+  "name": "AI短剧分镜架构师",
+  "description": "专业工具：使用双层逻辑将剧本拆解为视觉（Midjourney）和动态（Runway）提示词。",
+  "requestFramePermissions": []
+}
